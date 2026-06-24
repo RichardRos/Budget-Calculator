@@ -1,0 +1,132 @@
+.root {
+    -fx-background-color: #1c1c1e;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+.label {
+    -fx-text-fill: #f0f0f0;
+}
+
+.check-box {
+    -fx-text-fill: #f0f0f0;
+}
+
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: #2c2c2e;
+    -fx-background-radius: 8;
+    -fx-text-fill: #f0f0f0;
+    -fx-prompt-text-fill: #9a9a9c;
+    -fx-border-color: #3a3a3c;
+    -fx-border-radius: 8;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #f0f0f0;
+    -fx-background-color: #2c2c2e;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #2c2c2e;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #3a3a3c;
+}
+
+.check-box .box {
+    -fx-background-color: #2c2c2e;
+    -fx-border-color: #3a3a3c;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #1d9e75;
+}
+
+.button {
+    -fx-background-color: #1d9e75;
+    -fx-text-fill: #04342c;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #5dcaa5;
+}
+
+.button:pressed {
+    -fx-background-color: #178866;
+}
+
+.list-view {
+    -fx-background-color: #2c2c2e;
+    -fx-control-inner-background: #2c2c2e;
+    -fx-background-radius: 8;
+    -fx-border-color: #3a3a3c;
+    -fx-border-radius: 8;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f0f0f0;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #3a3a3c;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #2c2c2e;
+}
+
+.separator .line {
+    -fx-border-color: #3a3a3c;
+    -fx-border-width: 1;
+}
+
+.chart {
+    -fx-background-color: transparent;
+}
+
+.chart-pie.default-color0.pie-legend-symbol,
+.chart-pie.default-color0 { -fx-pie-color: #1d9e75; }
+.chart-pie.default-color1.pie-legend-symbol,
+.chart-pie.default-color1 { -fx-pie-color: #5dcaa5; }
+.chart-pie.default-color2.pie-legend-symbol,
+.chart-pie.default-color2 { -fx-pie-color: #178866; }
+.chart-pie.default-color3.pie-legend-symbol,
+.chart-pie.default-color3 { -fx-pie-color: #0d5c46; }
+.chart-pie.default-color4.pie-legend-symbol,
+.chart-pie.default-color4 { -fx-pie-color: #2c2c2e; }
+.chart-pie.default-color5.pie-legend-symbol,
+.chart-pie.default-color5 { -fx-pie-color: #3a3a3c; }
+
+.chart-title {
+    -fx-text-fill: #f0f0f0;
+}
+
+.chart-pie-label {
+    -fx-fill: #f0f0f0;
+}
+
+.chart-legend {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f0f0f0;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #f0f0f0;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: #2c2c2e;
+    -fx-background-radius: 0 8 8 0;
+}
+
+.date-picker .arrow {
+    -fx-background-color: #f0f0f0;
+}
